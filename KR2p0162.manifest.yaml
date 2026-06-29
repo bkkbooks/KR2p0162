@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR2p0162/v1
+canonical_location: https://kanripo.org/bkk/KR2p0162/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 子羔
+  identifiers:
+    krp: KR2p0162
+  tags:
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0162.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0162_001.yaml, hash: 'sha256:03d12bc4c634b4cda87bfa5d5877b6bfbe715e9655764343d372a2a18992ea6b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0162_001.markers.yaml, hash: 'sha256:7fa67e059ca6249c5d1e38ed54c6fa8876c647f9d44bcdc22d99a5a42bbecc5c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2p0162_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 523
+  label: 楚竹書五子羔
+  type: section
+  level: 1
+hash: sha256:bc86455bafb8f748d304ebfac3428d9e614c86b47839b6be7f04a7d330044760
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
