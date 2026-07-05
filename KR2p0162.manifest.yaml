@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0162_001.yaml, hash: 'sha256:03d12bc4c634b4cda87bfa5d5877b6bfbe715e9655764343d372a2a18992ea6b'}
+  - {seq: 1, filename: KR2p0162_001.yaml, hash: 'sha256:50fbbd89f0146615f36090bc9673dd9d35615dbf20d5ab1c03513047359ce52f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0162_001.markers.yaml, hash: 'sha256:7fa67e059ca6249c5d1e38ed54c6fa8876c647f9d44bcdc22d99a5a42bbecc5c'}
+  - {seq: 1, role: markers, filename: assets/KR2p0162_001.markers.yaml, hash: 'sha256:1e38136a0fe4d7de08fecc8858831ad863c5252feb936bc390af99a1dbae7bb8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,7 +30,4 @@ table_of_contents:
   label: 楚竹書五子羔
   type: section
   level: 1
-hash: sha256:bc86455bafb8f748d304ebfac3428d9e614c86b47839b6be7f04a7d330044760
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:42fbf557ff71b4764cc515664d76f619241cf295bd9f573f324ff1075f8c9df7
