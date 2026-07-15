@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2p0162/v1
 canonical_location: https://kanripo.org/bkk/KR2p0162/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 子羔
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0162_001.yaml, hash: 'sha256:50fbbd89f0146615f36090bc9673dd9d35615dbf20d5ab1c03513047359ce52f'}
+  - {seq: 1, filename: KR2p0162_001.yaml, hash: 'sha256:47bf618d4961e2d20183fa8eb5d54b353d4ced24696be3f53d9310cb5e9425a7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0162_001.markers.yaml, hash: 'sha256:1e38136a0fe4d7de08fecc8858831ad863c5252feb936bc390af99a1dbae7bb8'}
+  - {seq: 1, role: markers, filename: assets/KR2p0162_001.markers.yaml, hash: 'sha256:d356ff787fd39736d0e61629b8829f66f6151b9fba7447d97051dd3e1c05a34b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,4 +30,7 @@ table_of_contents:
   label: 楚竹書五子羔
   type: section
   level: 1
-hash: sha256:42fbf557ff71b4764cc515664d76f619241cf295bd9f573f324ff1075f8c9df7
+hash: sha256:c4f7b4e0f403fe447503840e4c73ea756d4cd7311fa7023a2ee9fe85d3254bff
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
